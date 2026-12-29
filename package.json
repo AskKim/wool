@@ -1,6 +1,6 @@
 {
   "name": "@askkim/wool",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "private": false,
   "description": "Route-less Wool & Fiber harvest panel, 90-day yield equivalent math, and IAGARB scorecard plugin for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -46,7 +46,9 @@
   "peerDependencies": {
     "react": ">=18.0.0",
     "react-dom": ">=18.0.0",
-    "lucide-react": ">=0.400.0"
+    "lucide-react": ">=0.400.0",
+    "@askkim/pedigree-host": ">=0.1.0-alpha.1",
+    "@askkim/offline-pwa-engine": ">=0.1.0-alpha.4"
   },
   "devDependencies": {
     "typescript": "^5.8.3"
