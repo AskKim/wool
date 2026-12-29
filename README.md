@@ -2,7 +2,7 @@
 
 Route-less Wool & Fiber harvest panel, 90-day yield equivalent math, and IAGARB scorecard plugin for The Free Pedigree Project.
 
-- **Version:** `0.1.0-alpha.1` (Alpha V1)
+- **Version:** `0.1.0-alpha.3` (Alpha V1)
 - **Module ID:** `wool`
 - **Kind:** `panel`
 - **Default status:** `hidden`
@@ -22,12 +22,6 @@ Extracted verbatim under `src/plugin/` (3 file(s)). The compiled package entrypo
 
 ## Host-Supplied Dependencies (Not Yet Extracted)
 
-These imports are resolved by the host app (`AskKim/A3-5` / `AskKim/Pedigree`) during app bundling:
-
-- `@domain/inputSanitization`
-- `@domain/models`
-- `@domain/models/weightInput`
-- `@utils/useAsyncSubmitLock`
 - `WeightUnitSelect`
 
 ## Workflows

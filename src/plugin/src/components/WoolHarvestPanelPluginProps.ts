@@ -7,7 +7,7 @@
  * cross the boundary, so no host module is loaded at runtime.
  */
 
-import type { SpeciesProfile, WoolHarvest } from '../domain/models';
+import type { SpeciesProfile, WoolHarvest } from '@askkim/pedigree-host/domain/models';
 
 export interface WoolHarvestPanelProps {
   speciesProfile: SpeciesProfile;

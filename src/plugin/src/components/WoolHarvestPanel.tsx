@@ -23,8 +23,8 @@ import {
   type WoolHarvest,
   type WoolHarvestMethod,
   type WeightUnit,
-} from '../domain/models';
-import { getWeightInputMeta, parseWeightInputToGrams } from '../domain/models/weightInput';
+} from '@askkim/pedigree-host/domain/models';
+import { getWeightInputMeta, parseWeightInputToGrams } from '@askkim/pedigree-host/domain/models/weightInput';
 import {
   compute90DayEquivalentGrams,
   computeDaysBetweenDateIso,

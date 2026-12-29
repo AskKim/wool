@@ -14,7 +14,7 @@
  * calculations run identically in unit tests, browser UI, printable pedigrees, and native builds.
  */
 
-import { isSafeRecordKey, sanitizePlainText, sanitizeSingleLineText } from './inputSanitization';
+import { isSafeRecordKey, sanitizePlainText, sanitizeSingleLineText } from '@askkim/pedigree-host/domain/inputSanitization';
 import {
   calendarMonthsBetweenIso,
   diffCalendarDaysIso,
@@ -25,7 +25,7 @@ import {
   todayDateIso,
   WoolHarvest,
   YMD_DATE,
-} from './models';
+} from '@askkim/pedigree-host/domain/models';
 
 export const IAGARB_MAX_POINTS = 100;
 export const IAGARB_REGISTRATION_MIN_POINTS = 80;

@@ -20,13 +20,12 @@ export interface PluginPackageManifest {
 
 export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   packageName: '@askkim/wool',
-  version: '0.1.0-alpha.2',
+  version: '0.1.0-alpha.3',
   moduleId: 'wool',
   kind: 'panel',
   title: 'Wool & Fiber Harvest Plugin',
   defaultStatus: 'hidden',
   hostDependencies: Object.freeze([
-  "@domain/models/weightInput",
   "WeightUnitSelect"
 ]),
   sourceFileCount: 3,
