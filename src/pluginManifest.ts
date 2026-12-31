@@ -20,7 +20,7 @@ export interface PluginPackageManifest {
 
 export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   packageName: '@askkim/wool',
-  version: '0.1.0-alpha.4',
+  version: '0.1.0-alpha.5',
   moduleId: 'wool',
   kind: 'panel',
   title: 'Wool & Fiber Harvest Plugin',
