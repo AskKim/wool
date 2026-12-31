@@ -289,25 +289,27 @@ export function WoolHarvestPanel({
             </label>
             <div className="space-y-1">
               <span className="text-[11px] text-[var(--workspace-muted)]">Prime Weight</span>
-              {renderWeightField({ id: "wool-prime-weight",
+              {renderWeightField({
+                id: "wool-prime-weight",
                 value: woolPrimeGrams,
                 unit: woolPrimeUnit,
                 placeholder: woolPrimeMeta.placeholder,
-                ariaLabel: `Prime Weight (${woolPrimeMeta.shortUnit,)`}
-                onValueChange={setWoolPrimeGrams}
+                ariaLabel: `Prime Weight (${woolPrimeMeta.shortUnit})`,
+                onValueChange: setWoolPrimeGrams,
                 onUnitChange: setWoolPrimeUnit,
-               })}
+              })}
             </div>
             <div className="space-y-1">
               <span className="text-[11px] text-[var(--workspace-muted)]">Grade / Seconds</span>
-              {renderWeightField({ id: "wool-grade-weight",
+              {renderWeightField({
+                id: "wool-grade-weight",
                 value: woolGradeGrams,
                 unit: woolGradeUnit,
                 placeholder: woolGradeMeta.placeholder,
-                ariaLabel: `Grade / Seconds (${woolGradeMeta.shortUnit,)`}
-                onValueChange={setWoolGradeGrams}
+                ariaLabel: `Grade / Seconds (${woolGradeMeta.shortUnit})`,
+                onValueChange: setWoolGradeGrams,
                 onUnitChange: setWoolGradeUnit,
-               })}
+              })}
             </div>
           </div>
 
